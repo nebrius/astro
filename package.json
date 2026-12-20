@@ -81,7 +81,7 @@
     "import-integrity-lint": "link:../eslint-plugin-fast-import",
     "knip": "5.82.1",
     "only-allow": "^1.2.2",
-    "oxlint": "^1.63.0",
+    "oxlint": "1.98.0",
     "pkg-pr-new": "^0.0.71",
     "prettier": "^3.8.1",
     "prettier-plugin-astro": "^0.14.1",
